@@ -219,6 +219,13 @@ body{overflow-x:hidden}
   box-shadow:0 18px 45px rgba(0,0,0,.22)
 }
 .price-placeholder{font-size:2.1rem;font-weight:900;letter-spacing:-.04em}
+.premium-hero .price-card{padding:clamp(18px,3vw,24px)}
+.premium-hero .price-card p{color:#41536c;margin:8px 0 0}
+.price-card .price-placeholder{font-size:clamp(1.45rem,3vw,1.9rem);line-height:1.15;margin-top:10px}
+.price-card .value-strip{grid-template-columns:1fr;gap:0;margin:12px 0}
+.price-card .value-item{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;padding:7px 0;border:0;border-bottom:1px solid var(--border);border-radius:0;background:none}
+.price-card .value-item strong{color:var(--text);font-size:.9rem}
+.price-card .value-item span{color:#41536c}
 .premium-list{list-style:none;padding:0}
 .premium-list li{margin:12px 0;padding-left:28px;position:relative}
 .premium-list li:before{content:"✓";position:absolute;left:0;color:#66e2a6;font-weight:950}
