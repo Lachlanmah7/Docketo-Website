@@ -8,12 +8,19 @@
 <meta name="theme-color" content="#2f80ed">
 <link rel="icon" href="assets/docketo-logo.png">
 <link rel="stylesheet" href="styles.css?v=premium-card-1">
+<link rel="canonical" href="https://docketo.online/">
+<script>
+  if (location.pathname.endsWith('/index.html')) {
+    const home = new URL('./', location.href);
+    history.replaceState(null, '', home.pathname + location.search + location.hash);
+  }
+</script>
 </head>
 <body>
 
 <header class="header">
   <div class="container nav">
-    <a class="brand" href="index.html">
+    <a class="brand" href="./">
       <img src="assets/docketo-logo.png" alt="Docketo logo">
       <span>Docketo</span>
     </a>
@@ -218,7 +225,7 @@
 <footer class="footer">
   <div class="container foot">
     <div>
-      <a class="brand" href="index.html">
+      <a class="brand" href="./">
         <img src="assets/docketo-logo.png" alt="Docketo logo">
         <span>Docketo</span>
       </a>
